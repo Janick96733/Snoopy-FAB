@@ -1,3 +1,3 @@
-from flatland.core.env_observation_builder import DummyObservationBuilder
+from submission.snoopy_fab.env_obs import EnvObservationBuilder
 
-MyObservationBuilder = DummyObservationBuilder
+MyObservationBuilder = EnvObservationBuilder

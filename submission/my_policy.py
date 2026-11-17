@@ -1,3 +1,3 @@
-from submission.random_policy import RandomPolicy
+from submission.snoopy_fab.policy import SnoopyFabPolicy
 
-MyPolicy = RandomPolicy
+MyPolicy = SnoopyFabPolicy
