@@ -1,0 +1,4 @@
+# Snoopy's PPO model (saved with Stable-Baselines3 2.9.0, PyTorch 2.14.1 CPU); torch is installed first from the CPU index
+sb3-contrib>=2.9,<2.10
+stable-baselines3>=2.9,<2.10
+gymnasium>=1.0

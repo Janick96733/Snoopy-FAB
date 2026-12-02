@@ -1,0 +1,69 @@
+{
+ "run_id": "2026-11-09_094148_snoopy_final_s0",
+ "purpose": "final",
+ "hp": {
+  "learning_rate": 0.001,
+  "rollout": 2048,
+  "batch_size": 256,
+  "n_epochs": 10,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip_range": 0.2,
+  "ent_coef": 0.03,
+  "net_arch": [
+   128,
+   128
+  ],
+  "n_envs": 10
+ },
+ "n_steps_per_env": 204,
+ "seed": 0,
+ "total_steps": 1000000,
+ "holdout": null,
+ "group": "final",
+ "obs_variant": "minimal",
+ "obs_size": 29,
+ "code_hash": "c8a20319c988c541",
+ "goals": [
+  "delay",
+  "passenger",
+  "punctuality",
+  "balanced"
+ ],
+ "theta": null,
+ "style": null,
+ "val_thetas": null,
+ "val_goals": {
+  "delay": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "passenger": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "punctuality": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "balanced": [
+   0.3333333333333333,
+   0.3333333333333333,
+   0.3333333333333333
+  ]
+ },
+ "preset_prob": 1.0,
+ "metric_scales": [
+  45.0,
+  7340.0,
+  1.0
+ ],
+ "paired_goals": 1,
+ "reward_norm": null,
+ "train_pool": 30000,
+ "scenario_cache": "30000/30000",
+ "disruptions": null
+}

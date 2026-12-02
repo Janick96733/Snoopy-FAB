@@ -1,0 +1,50 @@
+{
+ "features": [
+  "held_passengers",
+  "held_connection",
+  "held_punctual",
+  "held_delay",
+  "held_followers",
+  "reroute"
+ ],
+ "weights": {
+  "delay": [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "passenger": [
+   0.8831,
+   0.2495,
+   0.0,
+   8.9678,
+   0.0,
+   6.0006
+  ],
+  "punctuality": [
+   0.0,
+   0.0,
+   3.7249,
+   0.0639,
+   0.0,
+   0.0
+  ],
+  "balanced": [
+   0.0,
+   0.0,
+   3.7249,
+   0.0639,
+   0.0,
+   0.0
+  ]
+ },
+ "tuned": "2026-11-10 13:34",
+ "tune_seeds": [
+  100000,
+  100099
+ ],
+ "n_candidates": 700
+}
